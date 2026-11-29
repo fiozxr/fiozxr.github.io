@@ -1,93 +1,102 @@
-# 🛡️ Fiozxr Rahman - Portfolio
+FIOZXR
 
-![Status](https://img.shields.io/badge/Status-Active-success)
-![Focus](https://img.shields.io/badge/Focus-Cybersecurity-blue)
-![Backend](https://img.shields.io/badge/Backend-Supabase-green)
+Independent Developer · Software & Web Applications · AI · Systems · Security
 
-Welcome to the official repository for my personal portfolio website. This project serves as a central hub to showcase my journey as a cybersecurity student, my technical skill set, and the security tools I have developed.
+Building practical software, custom applications, web tools, automation, and experimental systems.
 
-## 📖 About Me
-
-I am Fiozxr Rahman, a driven Cybersecurity student with a keen interest in network security, ethical hacking, and defending against cyber threats.
-
-While I do not come from a traditional computer science academic background, I have cultivated strong practical experience in understanding complex systems and building defenses. My goal is to collaborate with fellow enthusiasts and expand my knowledge in securing digital infrastructure.
-
-## 💻 Tech Stack & Skills
-
-This portfolio is built as a lightweight, static website enhanced with cloud services.
-
-### Website Architecture
-* **Frontend:** HTML5, CSS3, and Vanilla JavaScript.
-* **Styling:** Custom CSS (`styles.css`) with responsive design for mobile and desktop.
-* **Fonts:** Montserrat and Roboto Mono via Google Fonts.
-* **Icons:** FontAwesome (v6.0.0).
-* **Backend:** **Supabase** (via CDN) is used to handle contact form submissions without a server.
-
-### My Technical Skills
-* **Network Security:** Protocols, firewalls, IDS/IPS, and VPNs.
-* **Programming:** Python, C++, and Bash scripting.
-* **Ethical Hacking:** Penetration testing and vulnerability assessment.
-* **OS & Systems:** Linux/Unix, Windows Server, and Virtualization.
-* **Cloud Security:** Basic knowledge of AWS/Azure best practices.
+"Portfolio" (https://fiozxr.github.io) · "Repositories" (https://github.com/fiozxr?tab=repositories) · "FIOZXR's Lab" (https://github.com/fiozxr/fiozxrs-lab)
 
 ---
 
-## 📂 Featured Projects
+About
 
-This repository highlights the following security tools I have developed:
+I'm an independent developer focused on building practical applications, exploring emerging technologies, and solving real-world problems through software.
 
-### 1. [CryXR](https://github.com/fiozxr/CryXR)
-* **Description:** A multi-layered encryption and decryption tool with custom cipher stacking, dynamic key derivation, and configurable cipher pipelines.
-* **Tech Stack:** Python, Cryptography (AES, RSA).
+My work spans web development, custom applications, management systems, AI-powered tools, cybersecurity, Linux, networking, and software experimentation.
 
-### 2. NetRecon
-* **Description:** A LAN reconnaissance scanner for active host discovery, open-port mapping, and service fingerprinting.
-* **Tech Stack:** Python, Scapy, Networking.
+I develop and experiment with applications ranging from lightweight browser-based tools and custom web platforms to Android applications, CLI utilities, automation systems, and AI integrations.
 
-### 3. WebVuln
-* **Description:** A Proof-of-Concept scanner for identifying basic web vulnerabilities such as XSS and SQL Injection.
-* **Tech Stack:** Python, Requests, Web Security.
+Development Areas
 
----
-
-## ⚙️ Installation & Setup
-
-To Download this portfolio locally:
-
-1.  **Clone the repo:**
-    ```bash
-    git clone https://github.com/fiozxr.github.io
-    ```
-2.  **Verify Files:** Ensure `index.html`, `styles.css`, and an `images/` folder containing `pfp.jpg` are present.
-3.  **Run:** Open `index.html` in your browser.
+- Web Development — Responsive web applications, interactive interfaces, browser-based tools, web platforms and frontend engineering.
+- Custom Applications — Developing purpose-built applications, utilities, mobile apps, desktop-oriented tools and experimental software.
+- Management Systems — Administrative platforms, attendance management, record management, workflow automation and digital services.
+- AI & Agent Engineering — AI agents, model integrations, automation, MCP tools and agent-oriented systems.
+- Cybersecurity — Security tools, encryption, network diagnostics, security research and privacy-oriented software.
+- Systems & Infrastructure — Linux, networking, self-hosting, command-line tools and hardware experimentation.
 
 ---
 
-## 🗄️ Database Configuration (Supabase)
+Featured Projects
 
-The contact form is powered by **Supabase**. The JavaScript logic in `index.html` sends data to a remote database.
+Web Applications & Custom Software
 
-If you are setting this up for yourself, you must configure your database table to match the code's expectation:
+Project| Description
+"YourSQL" (https://github.com/fiozxr/YourSQL)| A local, browser-based SQL workspace with SQLite, data persistence and import/export capabilities.
+"TXT Vault" (https://github.com/fiozxr/txtvault)| A zero-knowledge, client-side encrypted text vault.
+"Nyay" (https://github.com/fiozxr/nyay)| An AI-focused application and development project.
+"StreamyLAN" (https://github.com/fiozxr/StreamyLAN)| A local-network file sharing and media streaming ecosystem with web and Android interfaces.
 
-1.  **Create a Table:** The table must be named `messages`.
-2.  **Schema:** The table requires the following columns to accept the form data:
-    * `name` (Text)
-    * `email` (Text)
-    * `message` (Text)
-    * *Note: `id` and `created_at` usually default in Supabase.*
-3.  **Client Logic:** The script initializes the client using the specific URL and Key found in the footer script of `index.html`.
+Android & Custom Applications
 
-> **Security Note:** As a cybersecurity student, I am aware that the API key is exposed in the frontend. In a production environment, Row Level Security (RLS) policies are enforced on the Supabase table to ensure that public users can only **INSERT** messages, while only authenticated administrators can **READ** them.
+Project| Description
+"PocketRouter" (https://github.com/fiozxr/PocketRouter)| Android networking toolkit featuring network diagnostics, service discovery and Shizuku-assisted functionality.
+"Aurora" (https://github.com/fiozxr/aurora)| A customizable Android alarm and sleep application.
+"AI Coding Agents on Android" (https://github.com/fiozxr/ai-coding-agents-android)| Research and experiments around running AI coding agents on Android.
+"Pi Agent Android" (https://github.com/fiozxr/pi-agent-android)| Android-related experimentation with AI agent tooling.
+
+Management & Digital Systems
+
+Exploring and developing practical digital systems, including:
+
+- Attendance management systems
+- Administrative and record management applications
+- Web-based management platforms
+- Digital workflows and automation
+- Custom solutions for organizational needs
+
+AI, Automation & Developer Tools
+
+Project| Description
+"PhoneCall" (https://github.com/fiozxr/phonecall)| An AI-agent-driven telephone calling system with interactive call handling.
+"REA" (https://github.com/fiozxr/rea)| Reverse-engineering tooling and AI-agent integration experiments.
+"OpenCode Android" (https://github.com/fiozxr/opencode-agent-android)| Android experimentation around coding-agent workflows.
+"Codex Android" (https://github.com/fiozxr/codex-agent-android)| Android-related experiments with Codex agent workflows.
+
+Cybersecurity & Linux
+
+Project| Description
+"CryXR" (https://github.com/fiozxr/CryXR)| A Linux encryption utility using layered cryptographic operations.
+"PentestCode" (https://github.com/fiozxr/pentestcode)| Security-focused development and experimentation.
+"Trainy TUI" (https://github.com/fiozxr/trainy-tui)| A terminal-based music client for Linux.
 
 ---
 
-## 📬 Contact Information
+Technologies & Tools
 
-Feel free to reach out for collaborations or opportunities!
-
-* **Email:** [connect@fiozxrrahman.net.eu.org](mailto:connect@fiozxrrahman.net.eu.org)
-* **GitHub:** [fiozxr](https://github.com/fiozxr)
-* **Instagram:** [@fiozxr_](https://instagram.com/fiozxr_)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,js,ts,html,css,react,nextjs,kotlin,androidstudio,docker,git,github,supabase&perline=8" alt="Technologies">
+</p>My technology stack continues to evolve as I build, experiment, and explore new development environments.
 
 ---
-&copy; 2023 Fiozxr Rahman. No rights reserved.
+
+FIOZXR's Lab
+
+"FIOZXR's Lab" (https://github.com/fiozxr/fiozxrs-lab) is my technical publication and engineering notebook.
+
+It documents software development, AI, cybersecurity, Linux, systems, hardware experiments, tutorials, discoveries and engineering notes.
+
+---
+
+Philosophy
+
+- Build useful software.
+- Solve real problems.
+- Experiment with ideas.
+- Understand how systems work.
+- Prefer accessible and open technologies.
+- Keep improving through development and research.
+
+---
+
+Explore. Build. Understand. Improve.
